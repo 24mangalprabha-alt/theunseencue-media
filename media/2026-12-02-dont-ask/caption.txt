@@ -1,0 +1,17 @@
+One click in Claude Code can save your database password in plain text 👇
+
+When you pick "Yes, and don't ask again", Claude Code saves the whole approved command as a rule in .claude/settings.local.json. If that command had a password in it, the password is saved too.
+
+Claude Code hides that file from git, but only on your own machine. Copy, zip or push the project from anywhere else and the file can go with it. Researchers found 1,122 public files with secrets on GitHub, including 379 database passwords.
+
+And the UK's cyber agency (NCSC) warned last week that AI hacking agents now hunt for passwords left in code.
+
+3 fixes:
+1. Click "Yes", not "don't ask again", for commands with secrets (or use environment variables)
+2. Add .claude/settings.local.json to your repo's .gitignore
+3. If it was ever pushed, change the password first, then delete the rule
+
+Screens recreated with Claude Code's real wording · demo project, fake password.
+Sources: Apiiro research, Nov 2026 (via Cloud Security Alliance + iTWire) · UK NCSC blog, 24 Nov 2026
+
+#claudecode #vibecoding #cybersecurity #ai #devtools
