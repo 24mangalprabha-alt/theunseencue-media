@@ -1,0 +1,16 @@
+An AI hacked a server in 35 minutes. It cost €2. 👇
+
+The Dutch government's cyber agency (NCSC) tested ARTEX, a free AI hacking framework, in its own lab. The server ran software two months out of date. That was enough: the AI took control and changed the login page in about 35 minutes, for about €2 of AI computing. A simple website took about 1 minute and less than €0.20.
+
+Why it matters (my take): hacking used to cost an expert hours, so small apps weren't worth it. At a few cents per try, every app is.
+
+The good news: the NCSC says normal defences still work.
+1. Update your software
+2. Turn on two-factor login
+3. Take anything off the internet that doesn't need to be there
+
+Send this to whoever runs your website.
+
+Source: Dutch NCSC news + threat report "AI-gestuurde frameworks", 27 Nov 2026 (lab test on isolated machines). Narrated with an AI voice.
+
+#cybersecurity #ai #aiagents #hacking #websecurity
