@@ -133,5 +133,17 @@
       "https://itwire.com/business-it-news/security/claude-code-approval-files-found-exposing-company-secrets-on-github-says-apirro-researchers",
       "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks"
     ]
+  },
+  {
+    "slug": "2026-12-02-ai-hacker",
+    "title": "AI hacker (ARTEX) broke into a test server in 35 min for EUR 2 (Dutch NCSC lab test); every app worth a try; 3 fixes",
+    "media_id": "18063553304554950",
+    "permalink": "https://www.instagram.com/reel/DgdAFTyND1d/",
+    "timestamp": "2026-12-02T16:38:25+0000",
+    "version": "v2 (template v3: host Cue, tracker+meter, karaoke; tuned to viral benchmarks: motion 6.2, dead air 5%)",
+    "voice": "Chatterbox built-in, ENERGY 0.5 PACE 0.5, silences capped 0.12s",
+    "sources": [
+      "https://www.ncsc.nl/nieuws/ai-gestuurde-frameworks-versnellen-en-vergroten-digitale-aanvallen"
+    ]
   }
 ]
